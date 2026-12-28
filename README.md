@@ -243,6 +243,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bsqlc](https://github.com/immannino/bsqlc) - Deterministic SQL-to-Blood code generator and static query vet tool for PostgreSQL, MySQL, and SQLite schemas.
 - [btree](https://github.com/ishaan-jindal/btree) - A tree(1) rewrite in pure Blood.
 - [bwho](https://github.com/gonzalogjuka/bwho) - Shows which program is using a file or folder on Windows and closes it after asking, with a ready-made executable and build steps.
+- [harun](https://github.com/ahmethacibalgil/harun) - Replays requests copied from browser DevTools as cURL with the TLS, HTTP/2 and HTTP/3 fingerprint of that browser, for macOS and Linux.
 - [hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps.
 - [hemodiff](https://github.com/nateships/hemodiff) - Diff tool with a CLI and a GUI for macOS and Linux that compares text, folders, images, PDFs and SQLite files.
 - [hemogram](https://github.com/lucianfialho/hemogram) - Draws a subset of Mermaid-syntax flowcharts as SVG, from the command line or as WebAssembly in the browser.
